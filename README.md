@@ -1,0 +1,2 @@
+# Unimoments---A-secure-college-Exclusive-Photo-Sharing-
+UniMoments is a web-based social platform designed exclusively for college students. It combines the engaging experience of apps like Instagram with strict institutional authentication, privacy-first architecture, and built-in administrative controls to ensure safe, distraction-free, and meaningful digital interactions within academic environments.
